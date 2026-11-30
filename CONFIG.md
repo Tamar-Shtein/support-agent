@@ -6,7 +6,7 @@
 - **מה הסוכן עושה ולמה:** [`SPEC.md`](SPEC.md)
 - **איך הוא משתלב במערכת:** [`Architecture.md`](Architecture.md)
 
-> **סטטוס:** הקונפיגורציה מוכנה ונבדקה תחבירית. הסוכן עוד לא הועלה לחשבון, ולכן עדיין אין לו מזהה (`agent_...`).
+> **סטטוס:** גרסת חזרה של הסוכן (`ticket-triage-rehearsal`) **הורצה בקונסולה** עם 10 פניות בדיקה, אותו מודל, אותה רמת מאמץ ואותם Memory stores. התוצאות: [`rehearsal/RESULTS.md`](rehearsal/RESULTS.md). הגרסה המלאה, עם custom tools ו-Airtable, עוד לא הועלתה.
 
 ---
 
