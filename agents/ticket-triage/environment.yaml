@@ -1,0 +1,11 @@
+# agents/ticket-triage/environment.yaml
+# החדר שבו ה-tools של הסוכן רצים. רשת מוגבלת בלי אף host:
+# הסוכן לא צריך לפנות לשום מקום, כי כל הקריאות החוצה עוברות דרך ה-custom tools שלנו.
+name: ticket-triage-room
+config:
+  type: cloud
+  networking:
+    type: limited
+    allowed_hosts: []
+    allow_package_managers: false
+    allow_mcp_servers: false

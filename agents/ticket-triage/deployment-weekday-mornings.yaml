@@ -1,0 +1,22 @@
+# agents/ticket-triage/deployment-weekday-mornings.yaml
+# הטריגר: מתחיל session כל בוקר בימים א'-ה' ב-08:00 שעון ישראל.
+# הפלטפורמה מזיזה הרצות עד 9 דקות (jitter), ולכן מבטיחים לצוות "עד 08:15".
+agent: ./agent.md
+environment_id: ./environment.yaml
+resources:
+  - {path: ./memory_store-support-policies.yaml, access: read_only}
+  - {path: ./memory_store-support-notes.yaml, access: read_write}
+schedule:
+  type: cron
+  expression: "0 8 * * 0-4"
+  timezone: Asia/Jerusalem
+# תקרת הוצאה לכל הרצה: 2 דולר (הסכום בסנטים, כמחרוזת). מגיעים לתקרה, ההרצה נעצרת.
+budget:
+  type: limit
+  max_list_cost: {amount: "200", currency: USD}
+initial_events:
+  - type: user.message
+    content:
+      - type: text
+        text: |
+          בוקר טוב. מיין את כל הפניות במצב "חדש" לפי ההוראות שלך, ובסוף שלח את דוח הבוקר.

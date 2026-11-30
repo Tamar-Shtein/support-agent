@@ -1,0 +1,6 @@
+# agents/ticket-triage/memory_store-support-policies.yaml
+# כללי המוקד ותבניות התשובה. אנשים כותבים, הסוכן רק קורא (מחובר כ-read_only ב-deployment).
+name: support-policies
+description: >-
+  Service center rules: reply guidelines, urgency rules and reply templates.
+  Always read this folder before triaging. Never deviate from these rules.

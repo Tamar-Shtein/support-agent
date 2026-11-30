@@ -1,0 +1,8 @@
+# agents/ticket-triage/memory_store-support-notes.yaml
+# המחברת של הסוכן: לקחים מתיקוני נציגים ויומן הרצות. הסוכן קורא וכותב (read_write).
+name: support-notes
+description: >-
+  Your own notebook. lessons.md holds rules learned from representatives'
+  corrections, one line each with a date. runs/last-run.md is the summary of
+  the previous run; runs/YYYY-MM.md is a one-line-per-run monthly log.
+  Never write customer contact details or secrets here.
